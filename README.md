@@ -16,8 +16,6 @@ Projeyi kendi bilgisayarınızda çalıştırmak için aşağıdaki adımları i
 Proje dizininde terminali açın ve gerekli kütüphaneleri yükleyin:w
 
 ```bash
-pip install requests python-dotenv
-
 
 Proje ana dizininde .env adında bir dosya oluşturun.
 OPENWEATHER_API_KEY=senin_api_anahtarin_buraya
